@@ -25,6 +25,6 @@ public class Bully : MonoBehaviour
 
     void Update()
     {
-        agent.SetDestination(player.position); //always chase kenny, but only if he is close enough
+        agent.SetDestination(player.position); //always chase kenny, 
     }
 }
