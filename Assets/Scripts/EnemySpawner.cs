@@ -8,8 +8,6 @@ public class EnemySpawner : MonoBehaviour
 
     [SerializeField] private Transform player; //kenny
 
-    [SerializeField] private Transform[] patrolPoints; //points for the bullies when rthey are far away
-
     [SerializeField] private float minSpeed = 3f; //slowest
     [SerializeField] private float maxSpeed = 6f; //fastest
 
@@ -66,7 +64,6 @@ public class EnemySpawner : MonoBehaviour
         Bully bully = Instantiate(prefab, hit.position, point.rotation);
         
         bully.player = player;
-        bully.patrolPoints = patrolPoints;
 
         NavMeshAgent agent = bully.GetComponent<NavMeshAgent>();
         bool isFast = Random.value < fastChance;

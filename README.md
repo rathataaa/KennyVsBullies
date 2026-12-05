@@ -15,7 +15,7 @@ But watch out!!  It seems like they have different speeds, so sometimes it's sma
 
 - Water gun: Shoot with the left mouse button. Each shot does 10 dmg to a bully.
 
-- Enemies - Bullies spawn at different spawn points (empty gameobjects) around the playgound. They patrol (sometimes) but it can be very buggy - future work!. Nonetheless they chase Kenny when he comes close! A bully is "soaked" and destroyed after 5 hits.
+- Enemies - Bullies spawn at different spawn points (empty gameobjects) around the playgound. They always chase Kenny using NavMesh. A bully is "soaked" and destroyed after 5 hits.
 
 - Health - Kenny starts with 100 health and loses 10 each time a bully touch him (would like hit animation for future work). At 0 health the game returns to the menu (introduction scene).
 
@@ -42,7 +42,7 @@ But watch out!!  It seems like they have different speeds, so sometimes it's sma
 
 ### Scripts
 
-- Bully - Used for patrolling between points and chasing Kenny with NavMesh.
+- Bully - Used for chasing Kenny with NavMesh.
 - CameraSwitch - Used for swithcing between third and first person, and showing the right water gun (influenced by H1Z1).
 - EnemySpawner - Used for spawning bullies with random speeds and making the spawn time shorter over time.
 - InstancingGrass - Used for drawing grass with GPU instancing.

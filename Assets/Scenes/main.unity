@@ -26692,7 +26692,6 @@ MonoBehaviour:
   - {fileID: 1135294831}
   - {fileID: 1191371767}
   player: {fileID: 21984008}
-  patrolPoints: []
   minSpeed: 3
   maxSpeed: 6
   fastChance: 0.212
@@ -33084,7 +33083,7 @@ MonoBehaviour:
   m_VertexBufferAutoSizeReduction: 0
   m_useMaxVisibleDescender: 1
   m_pageToDisplay: 1
-  m_margin: {x: -87.92432, y: 0, z: 0, w: 0}
+  m_margin: {x: -87.92432, y: 0, z: -83.27075, w: 0}
   m_isUsingLegacyAnimationComponent: 0
   m_isVolumetricText: 0
   m_hasFontAssetChanged: 0
