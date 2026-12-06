@@ -2,6 +2,8 @@
                                                        
  # WELCOME TO KennyVSBullies
 
+ ![KennyVsBullies](KennyVsBullies.gif)
+
 Kenny has been very irritated for the past couple of months, because the bullies have taken over the famous playground! So now he has brought his water gun,  and he wants revenge by soaking them.
 
 But watch out!!  It seems like they have different speeds, so sometimes it's smart to climb some of the playground equipment (only some are climbable). The goal is to soak as many bullies as possible, but be careful because they have grown-up muscles! So it hurts when they hit you, and Kenny knows all about that.
